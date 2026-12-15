@@ -1,0 +1,14 @@
+:root{--bs-link-color:#00685d;--bs-link-color-rgb:0,104,93}
+.navbar{background:#142f47;color:white;border-bottom:4px solid #169589}
+.navbar .nav-link,.navbar .navbar-brand,.navbar .nav-link.active{color:#fff}
+.navbar .nav-link:hover{color:#94e6cf}
+body{color:#233b49;line-height:1.65}
+h1.title,h2{font-family:Georgia,serif;color:#14334b;letter-spacing:-.025em}
+h1.title{font-size:clamp(2rem,4vw,3.1rem);line-height:1.12}
+h2{margin-top:1.6em}
+.subtitle{color:#00685d;font-weight:500}
+div.sourceCode{border-left:3px solid #138579}
+.cell-output-display img{max-width:100%;height:auto}
+a[role=doc-biblioref]{color:#526d79}
+blockquote{border-left:4px solid #bf531d;color:#14334b}
+@media print{.navbar,#quarto-margin-sidebar,.code-copy-button{display:none}img,table{break-inside:avoid}pre{white-space:pre-wrap}}

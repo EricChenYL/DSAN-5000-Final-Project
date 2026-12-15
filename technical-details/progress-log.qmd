@@ -1,0 +1,12 @@
+---
+title: "Progress log"
+---
+
+## December 14, 2026
+
+[Yaoleng Chen](../index.qmd#about-the-author) selected the U.S. vehicle efficiency topic. The [AI disclosure](llm-usage-log.qmd) describes how the work was divided. [@codex]
+
+- Reviewed the template, archived the originals and tested the Python and Quarto environment.
+- Retrieved the vehicle catalog through the export API after the primary site returned a maintenance page. Checked IDs, fuel definitions and endpoint coverage.
+- Built the analysis cohort and reserved model families for testing. Compared drive options within matched groups.
+- Evaluated dimension reduction, clustering and three prediction tasks. Checked the buyer report against notebook results and prepared local submission files. [@codex]

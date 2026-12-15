@@ -1,0 +1,39 @@
+---
+title: "How much fuel does the other version use?"
+subtitle: "A guide to comparing gasoline vehicle ratings"
+author: "Yaoleng Chen"
+---
+
+A 2022 Acura MDX in the study carries a combined rating of 22 miles per gallon with front-wheel drive and 21 with all-wheel drive. Over 12,000 miles, those figures translate to roughly 545 and 571 gallons. A difference of just one MPG adds up to **26 gallons**. [@codex]
+
+## Start with the options on your list
+
+The [vehicle archive](../technical-details/data-collection/main.ipynb) contains 3,276 qualifying gasoline configurations from model years 2021 through 2023. These include non-plug-in hybrids. The analysis reserves 781 configurations for testing, leaving 2,495 for the comparisons below. Every configuration counts once, regardless of sales. The ratings describe available choices and cannot establish what an average U.S. driver actually used. [@codex]
+
+Cars and SUVs both had a middle rating of 23 MPG. Their upper ranges differed. About 16 in 100 cars reached 30 MPG, compared with 10 in 100 SUVs and one in 100 pickups. A shopper with a 30 MPG goal could still find options in each group. [@codex]
+
+![The dashed line marks 30 MPG. White lines inside the boxes mark the middle rating for each body group.](../assets/figures/distribution.png)
+
+## Check the drive layout
+
+For a closer comparison, the analysis paired front-wheel and all-wheel versions of the same model family and year. It also held engine size, cylinders, transmission category, fuel grade, hybrid designation and body group constant. When several trims qualified on one side, their MPG ratings were averaged. [@codex]
+
+![Of 189 matched groups, 171 favored front-wheel drive and 18 tied.](../assets/figures/paired.png)
+
+The average gap was 1.44 MPG. Giving each of the 60 families equal influence barely changed it, to 1.47 MPG. At 12,000 miles, the middle difference across the paired ratings was about 24 gallons. For your own comparison, divide the miles you expect to drive by each rating and subtract the two results. This accounts for the fact that an extra MPG saves more fuel at a low starting rating [@Larrick_2008]. [@codex]
+
+The matched set leans heavily toward SUVs, with 142 of the 189 groups. Only two involve pickups. Differences in tires, weight or trim packages could explain part of the gap. The data do not isolate the mechanical effect of adding all-wheel drive. [@codex]
+
+## When a specification sheet falls short
+
+Larger engines generally came with lower ratings, even after giving each family one vote. Yet two groups of vehicles averaging about four cylinders returned very different ratings, roughly 26 and 40 MPG. Those groups were formed using the ratings themselves. They illustrate the range a shopper might encounter within a familiar engine category. [@codex]
+
+![Orange points mark hybrids. The spread among small engines shows why displacement alone cannot settle a purchase decision.](../assets/figures/engines.png)
+
+A model using specifications missed the official rating by 1.59 MPG on average for vehicle families it had never seen. That error is slightly larger than the typical one-MPG gap between matched versions. The model also had more trouble with hybrids, missing by 2.11 MPG on average. The [prediction results](../technical-details/supervised-learning/main.ipynb) show why an estimate is a poor tie-breaker for similar trims. [@codex]
+
+Consider a search tool that recommends cars rated at least 30 MPG. One method correctly identified 72 of its 76 recommendations, yet left out 61 qualifying configurations. Another found 120 of the 133 qualifying options, at the cost of including more vehicles below the threshold. For a first search, the second approach gives buyers a wider list to check. [@codex]
+
+## A practical decision
+
+Start with the space and traction you need. Check the combined rating for the exact engine and drive layout, then compare gallons over your own mileage. If the fuel difference looks small, weigh it against what the package adds. These label-based calculations cannot account for your routes, weather or driving habits. [@codex]

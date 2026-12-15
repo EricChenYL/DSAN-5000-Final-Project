@@ -1,0 +1,40 @@
+project:
+  type: website
+  resources:
+    - data/raw-data/vehicles.csv
+    - data/processed-data/cars.csv
+    - assets/figures
+  render:
+    - index.qmd
+    - report/report.qmd
+    - technical-details/*/main.ipynb
+    - technical-details/*.qmd
+website:
+  title: "DSAN 5000  /  Fuel Economy"
+  favicon: assets/gu-logo.png
+  navbar:
+    left:
+      - href: index.qmd
+        text: Overview
+      - href: report/report.qmd
+        text: Report
+      - text: Technical details
+        menu:
+          - href: technical-details/data-collection/main.ipynb
+          - href: technical-details/data-cleaning/main.ipynb
+          - href: technical-details/eda/main.ipynb
+          - href: technical-details/unsupervised-learning/main.ipynb
+          - href: technical-details/supervised-learning/main.ipynb
+          - href: technical-details/progress-log.qmd
+          - href: technical-details/llm-usage-log.qmd
+bibliography: assets/references.bib
+csl: assets/nature.csl
+format:
+  html:
+    theme: cosmo
+    css: assets/site.css
+    toc: true
+    code-wrap: true
+    code-copy: true
+    fig-align: center
+    link-external-newwindow: true

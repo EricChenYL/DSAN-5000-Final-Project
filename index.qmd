@@ -1,0 +1,35 @@
+---
+title: "Fuel Efficiency and Vehicle Characteristics in the U.S. Automotive Market"
+subtitle: "A comparison of gasoline cars, SUVs and pickups from model years 2021–2023"
+author: "Yaoleng Chen"
+---
+
+A buyer deciding between two versions of the same SUV faces a narrower question than a national fuel economy average can answer. How much extra gasoline might the all-wheel-drive version use? Across 189 matched comparisons, the median difference amounts to **about 24 gallons over 12,000 miles**. The comparison covers configurations with both drive options in the data. [@codex]
+
+![Each observation in the histogram compares two drive layouts within a model family and year.](assets/figures/paired.png)
+
+[Read the buyer report](report/report.qmd) · [Inspect the comparisons](technical-details/eda/main.ipynb) · [Download the analysis data](data/processed-data/cars.csv)
+
+## Why the comparison matters
+
+Knittel studies how changes in power and weight can absorb technical improvements that might otherwise raise fuel economy [@Knittel_2011]. That trade-off makes an average across unlike vehicles a difficult guide for someone who already has a particular model in mind. Matching engine and body characteristics narrows the comparison, although the catalog lacks weight and horsepower. [@codex]
+
+Reynolds and Kandlikar examine how weight and power relate to fuel consumption in hybrid and conventional vehicles [@Reynolds_2007]. This motivates a separate check on how well the same prediction method works for hybrid vehicles. A single hybrid indicator cannot capture differences in the size or function of an electric motor. [@codex]
+
+Larrick and Soll show how MPG can distort judgments about gasoline savings [@Larrick_2008]. The same five MPG gain saves 200 gallons over 12,000 miles when moving from 15 to 20 MPG, compared with about 57 gallons when moving from 30 to 35. The report therefore converts each pair of ratings to gallons before summarizing the difference. [@codex]
+
+## Research questions
+
+1. How often do cars, SUVs and pickups reach 30 combined MPG?
+2. Does the association between displacement and MPG persist when each model family counts once?
+3. How far apart are front-wheel and all-wheel ratings among comparable options?
+4. Do groups formed from engines and ratings resemble familiar body styles?
+5. How accurately can specifications predict MPG for unseen model families?
+6. How many qualifying configurations does a 30 MPG screen overlook?
+7. How well can mechanical specifications distinguish cars, SUVs and pickups? [@codex]
+
+## About the author
+
+Yaoleng Chen chose this topic for Georgetown’s DSAN 5000 course to explore how well vehicle specifications predict fuel economy across model families. [@codex]
+
+[AI disclosure](technical-details/llm-usage-log.qmd)

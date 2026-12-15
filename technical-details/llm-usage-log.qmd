@@ -3,4 +3,4 @@ title: "AI disclosure"
 date: 2026-12-14
 ---
 
-OpenAI Codex helped Yaoleng Chen develop, revise, and refine the entire project. Its contributions included designing the analysis, preparing the data, writing and running the code, creating the figures, drafting the report, and building the website. [@codex]
+OpenAI Codex helped Yaoleng Chen develop, revise, and refine the entire project. Its contributions included designing the analysis, preparing the data, writing and running the code, creating the figures. [@codex]
